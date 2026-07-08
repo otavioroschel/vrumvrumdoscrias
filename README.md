@@ -6,7 +6,7 @@ Repositório dedicado aos setups e tunings do Forza. Os dados exibidos neste pro
 
 O banco de dados deste projeto é gerido inteiramente através de uma planilha do Google Sheets.
 
-🔗 **Link da Planilha Base:** [COLE_AQUI_O_LINK_DA_SUA_PLANILHA_GOOGLESHEETS]
+🔗 **Link da Planilha Base:** (https://docs.google.com/spreadsheets/d/1ODyDFw3jSHIO7hx8mciH33QCBtqIOe1DJTGYgNFjTFE/edit?gid=0#gid=0)
 
 > **Nota:** Para que a aplicação leia os dados corretamente, certifique-se de que a planilha (ou a aba específica) esteja configurada para "Publicar na Web" em formato CSV, ou que o acesso de leitura da API esteja público/autorizado conforme a configuração do projeto.
 
