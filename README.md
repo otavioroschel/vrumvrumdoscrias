@@ -44,8 +44,6 @@ Este projeto utiliza um ecossistema front-end (React / Vue). Para rodá-lo na su
    Após a instalação terminar, inicie a aplicação com o comando:
    ```bash
    npm run dev
-   # Nota: Caso o projeto tenha sido criado com Create React App antigo ou Vue CLI, o comando pode ser "npm start" ou "npm run serve".
-   ```
 
 6. **Acesse no navegador**
    O terminal exibirá um link local (geralmente `http://localhost:5173` ou `http://localhost:3000`). Segure a tecla `Ctrl` e clique no link para abrir o projeto rodando no seu navegador!
